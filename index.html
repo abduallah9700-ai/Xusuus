@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XUSUUS | Luxury Film Photography Studio — Mogadishu</title>
+  <meta name="description" content="XUSUUS is Mogadishu's premier luxury film photography studio. We capture weddings, portraits, fashion, and unforgettable moments with cinematic precision and artistic vision.">
+  <meta name="keywords" content="Xusuus, photography studio, Mogadishu, Somalia, wedding photography, portrait, fashion photography, film photography">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       NAVIGATION
+  ========================================================= -->
+  <nav class="nav" id="main-nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" id="nav-logo">XUSUUS</a>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#about" class="nav__link nav__link--active" id="nav-about">ABOUT US</a></li>
+        <li><a href="#albums" class="nav__link" id="nav-albums">ALBUMS</a></li>
+        <li><a href="#frames" class="nav__link" id="nav-frames">FRAMES</a></li>
+        <li><a href="#services" class="nav__link" id="nav-services">SERVICES</a></li>
+        <li><a href="#portfolio" class="nav__link" id="nav-portfolio">PORTFOLIO</a></li>
+      </ul>
+
+      <a href="https://wa.me/252612104127" target="_blank" rel="noopener noreferrer" class="btn btn--inverted btn--sm" id="nav-cta">
+        LET'S CONNECT <span class="btn__icon" aria-hidden="true">↗</span>
+      </a>
+
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="nav__mobile" id="mobile-menu" aria-hidden="true">
+      <ul>
+        <li><a href="#about" class="nav__mobile-link" id="mob-about">ABOUT US</a></li>
+        <li><a href="#albums" class="nav__mobile-link" id="mob-albums">ALBUMS</a></li>
+        <li><a href="#frames" class="nav__mobile-link" id="mob-frames">FRAMES</a></li>
+        <li><a href="#services" class="nav__mobile-link" id="mob-services">SERVICES</a></li>
+        <li><a href="#portfolio" class="nav__mobile-link" id="mob-portfolio">PORTFOLIO</a></li>
+      </ul>
+      <a href="https://wa.me/252612104127" target="_blank" rel="noopener noreferrer" class="btn btn--inverted mt-24" id="mob-cta">LET'S CONNECT ↗</a>
+    </div>
+  </nav>
+
+  <!-- =========================================================
+       HERO
+  ========================================================= -->
+  <header class="hero" id="hero">
+    <div class="hero__inner">
+
+      <!-- Left: service category list -->
+      <!-- Left: image -->
+      <div class="hero__left-img">
+        <div class="hero__image-wrap">
+          <img
+            src="images/hero_nabad.jpg"
+            alt="Three boys sitting on a wall by the sea — captured by Xusuus Photography"
+            class="hero__image"
+            id="hero-img"
+            width="800"
+            height="1000"
+          >
+        </div>
+      </div>
+
+      <!-- Right: categories + headline + caption -->
+      <div class="hero__right-text">
+        <nav class="hero__categories" aria-label="Service categories">
+          <button class="hero__cat hero__cat--dim" data-category="natural" id="cat-natural">NATURAL</button>
+          <button class="hero__cat hero__cat--dim" data-category="product" id="cat-product">PRODUCT</button>
+          <button class="hero__cat hero__cat--active" data-category="wedding" id="cat-wedding">
+            WEDDING
+            <span class="hero__badge">ARTIST</span>
+          </button>
+          <button class="hero__cat hero__cat--dim" data-category="prewedding" id="cat-prewedding">PREWEDDING</button>
+          <button class="hero__cat hero__cat--dim" data-category="videography" id="cat-videography">VIDEOGRAPHY</button>
+          <button class="hero__cat hero__cat--dim" data-category="event" id="cat-event">EVENT</button>
+          <button class="hero__cat hero__cat--dim" data-category="portrait" id="cat-portrait">PORTRAIT</button>
+        </nav>
+
+        <div class="hero__headline-wrap" aria-live="polite">
+          <h1 class="hero__headline" id="hero-headline">
+            THE BEST<br>FOR ALL YOUR<br>PHOTOGRAPHY<br>NEEDS
+          </h1>
+        </div>
+
+        <p class="hero__caption">
+          CHOOSE US TO IMMORTALIZE YOUR PRECIOUS MOMENTS IN PRICELESS AND IMMERSIVE WORKS OF VISUAL ART
+        </p>
+
+        <div class="hero__controls">
+          <button class="icon-btn" id="hero-prev" aria-label="Previous category">←</button>
+          <button class="icon-btn" id="hero-next" aria-label="Next category">→</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll" aria-hidden="true">
+      <span class="hero__scroll-line"></span>
+      <span class="hero__scroll-text">SCROLL</span>
+    </div>
+  </header>
+
+
+  <!-- =========================================================
+       ALBUMS
+  ========================================================= -->
+  <section class="albums section--alt" id="albums">
+    <div class="container">
+
+      <!-- Section header -->
+      <div class="albums__header">
+        <div class="albums__header-left">
+          <h2 class="albums__title">ALBUMS</h2>
+        </div>
+        <div class="albums__header-right">
+          <p class="body-md albums__desc">
+            Preserving memories in high-contrast detail. Our physical albums are designed as artifacts of your most intimate moments, crafted to last generations.
+          </p>
+        </div>
+      </div>
+
+      <!-- Pricing cards -->
+      <div class="albums__grid">
+
+        <!-- Premium Selection -->
+        <div class="album-card reveal-item" id="album-premium" style="--delay: 0ms">
+          <div class="album-card__img-wrap">
+            <img
+              src="images/album_premium.jpg"
+              alt="Premium leather-bound photography album with central photo window"
+              class="album-card__img"
+              loading="lazy"
+            >
+          </div>
+          <div class="album-card__body">
+            <div class="album-card__header">
+              <h3 class="album-card__name">PREMIUM SELECTION</h3>
+              <span class="album-card__price">$18</span>
+            </div>
+            <p class="album-card__sub label-caps">200 IMAGES • CURATED SELECTION</p>
+            <ul class="album-card__features">
+              <li class="album-card__feature">
+                <span class="album-card__check" aria-hidden="true">✓</span>
+                Italian Handcrafted Leather
+              </li>
+              <li class="album-card__feature">
+                <span class="album-card__check" aria-hidden="true">✓</span>
+                Museum Grade Fine-Art Paper
+              </li>
+              <li class="album-card__feature">
+                <span class="album-card__check" aria-hidden="true">✓</span>
+                Lay-flat Binding Technology
+              </li>
+            </ul>
+            <a href="https://wa.me/252612104127" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--full" id="btn-premium">SELECT PREMIUM</a>
+          </div>
+        </div>
+
+        <!-- Signature Collection (featured) -->
+        <div class="album-card album-card--featured reveal-item" id="album-signature" style="--delay: 150ms">
+          <div class="album-card__img-wrap">
+            <img
+              src="images/album_signature.jpg"
+              alt="Signature linen cloth-bound landscape photography album"
+              class="album-card__img"
+              loading="lazy"
+            >
+          </div>
+          <div class="album-card__body">
+            <div class="album-card__header">
+              <h3 class="album-card__name">SIGNATURE COLLECTION</h3>
+              <span class="album-card__price">$18</span>
+            </div>
+            <p class="album-card__sub label-caps">100 IMAGES • EDITORIAL LAYOUT</p>
+            <ul class="album-card__features">
+              <li class="album-card__feature">
+                <span class="album-card__check" aria-hidden="true">✓</span>
+                Premium Linen Cloth Finish
+              </li>
+              <li class="album-card__feature">
+                <span class="album-card__check" aria-hidden="true">✓</span>
+                Professional Matte Coating
+              </li>
+              <li class="album-card__feature">
+                <span class="album-card__check" aria-hidden="true">✓</span>
+                Custom Debossed Title
+              </li>
+            </ul>
+            <a href="https://wa.me/252612104127" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--full" id="btn-signature">SELECT SIGNATURE</a>
+          </div>
+        </div>
+
+        <!-- Essential Keepsake -->
+        <div class="album-card reveal-item" id="album-essential" style="--delay: 300ms">
+          <div class="album-card__img-wrap">
+            <img
+              src="images/album_keepsake.png"
+              alt="Essential square linen hardcover photobook showing layout spread"
+              class="album-card__img"
+              loading="lazy"
+            >
+          </div>
+          <div class="album-card__body">
+            <div class="album-card__header">
+              <h3 class="album-card__name">ESSENTIAL KEEPSAKE</h3>
+              <span class="album-card__price">$18</span>
+            </div>
+            <p class="album-card__sub label-caps">50 IMAGES • MINIMALIST DESIGN</p>
+            <ul class="album-card__features">
+              <li class="album-card__feature">
+                <span class="album-card__check" aria-hidden="true">✓</span>
+                Matte Laminated Cover
+              </li>
+              <li class="album-card__feature">
+                <span class="album-card__check" aria-hidden="true">✓</span>
+                Standard Lay-flat Pages
+              </li>
+              <li class="album-card__feature">
+                <span class="album-card__check" aria-hidden="true">✓</span>
+                Rapid 7-Day Fulfillment
+              </li>
+            </ul>
+            <a href="https://wa.me/252612104127" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--full" id="btn-essential">SELECT ESSENTIAL</a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FRAMES
+  ========================================================= -->
+  <section class="frames section" id="frames">
+    <div class="container">
+
+      <!-- Section header -->
+      <div class="frames__header">
+        <div class="frames__header-left">
+          <span class="label-caps frames__eyebrow">OUR FRAMES</span>
+          <h2 class="frames__title">FRAMES</h2>
+        </div>
+        <div class="frames__header-right">
+          <p class="body-md frames__desc">
+            Every photograph deserves a home that honours it. Our frames are crafted from premium materials — designed to complement your images and elevate any wall into a gallery.
+          </p>
+        </div>
+      </div>
+
+      <!-- Frame type cards -->
+      <div class="frames__grid">
+
+        <!-- Classic Black -->
+        <article class="frame-card reveal-item" id="frame-classic" style="--delay: 0ms">
+          <div class="frame-card__img-wrap">
+            <span class="frame-card__badge label-caps">BESTSELLER</span>
+            <img
+              src="images/frames_black_gallery.png"
+              alt="Classic matte black gallery frames on white wall"
+              class="frame-card__img"
+              loading="lazy"
+            >
+          </div>
+          <div class="frame-card__body">
+            <div class="frame-card__header">
+              <div>
+                <h3 class="frame-card__name">CLASSIC BLACK</h3>
+                <p class="frame-card__material label-caps">MATTE BLACK WOOD · WHITE MAT</p>
+              </div>
+              <span class="frame-card__price">FROM $35</span>
+            </div>
+            <p class="frame-card__desc body-md">
+              Our most iconic frame. Thin matte black profile with a wide white mat board — the gallery standard for fine art photography prints.
+            </p>
+            <ul class="frame-card__sizes" aria-label="Available sizes">
+              <li class="frame-card__size" id="fcs-1">4×6</li>
+              <li class="frame-card__size" id="fcs-2">5×7</li>
+              <li class="frame-card__size frame-card__size--active" id="fcs-3">8×10</li>
+              <li class="frame-card__size" id="fcs-4">11×14</li>
+              <li class="frame-card__size" id="fcs-5">16×20</li>
+              <li class="frame-card__size" id="fcs-6">20×24</li>
+            </ul>
+            <a href="https://wa.me/252612104127" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--full" id="btn-frame-classic">ORDER CLASSIC BLACK</a>
+          </div>
+        </article>
+
+        <!-- Natural Wood -->
+        <article class="frame-card frame-card--featured reveal-item" id="frame-natural" style="--delay: 150ms">
+          <div class="frame-card__img-wrap">
+            <img
+              src="images/frames_wood_natural.png"
+              alt="Natural light wood frame with white mat board"
+              class="frame-card__img"
+              loading="lazy"
+            >
+          </div>
+          <div class="frame-card__body">
+            <div class="frame-card__header">
+              <div>
+                <h3 class="frame-card__name">NATURAL WOOD</h3>
+                <p class="frame-card__material label-caps">OAK VENEER · WHITE MAT</p>
+              </div>
+              <span class="frame-card__price">FROM $45</span>
+            </div>
+            <p class="frame-card__desc body-md">
+              Warm, natural oak veneer with a slim profile. Pairs beautifully with both colour and monochrome prints for a refined, Scandinavian aesthetic.
+            </p>
+            <ul class="frame-card__sizes" aria-label="Available sizes">
+              <li class="frame-card__size" id="fns-1">4×6</li>
+              <li class="frame-card__size" id="fns-2">5×7</li>
+              <li class="frame-card__size frame-card__size--active" id="fns-3">8×10</li>
+              <li class="frame-card__size" id="fns-4">11×14</li>
+              <li class="frame-card__size" id="fns-5">16×20</li>
+              <li class="frame-card__size" id="fns-6">20×24</li>
+            </ul>
+            <a href="https://wa.me/252612104127" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--full" id="btn-frame-natural">ORDER NATURAL WOOD</a>
+          </div>
+        </article>
+
+        <!-- Float / Modern -->
+        <article class="frame-card reveal-item" id="frame-float" style="--delay: 300ms">
+          <div class="frame-card__img-wrap">
+            <img
+              src="images/frames_float_modern.png"
+              alt="Modern float frame with photo appearing to float inside"
+              class="frame-card__img"
+              loading="lazy"
+            >
+          </div>
+          <div class="frame-card__body">
+            <div class="frame-card__header">
+              <div>
+                <h3 class="frame-card__name">FLOAT FRAME</h3>
+                <p class="frame-card__material label-caps">DEEP BLACK BOX · NO MAT</p>
+              </div>
+              <span class="frame-card__price">FROM $55</span>
+            </div>
+            <p class="frame-card__desc body-md">
+              A deep shadow-box frame with no mat board — the print appears to float within the frame, creating a bold three-dimensional effect.
+            </p>
+            <ul class="frame-card__sizes" aria-label="Available sizes">
+              <li class="frame-card__size" id="ffs-1">5×7</li>
+              <li class="frame-card__size frame-card__size--active" id="ffs-2">8×10</li>
+              <li class="frame-card__size" id="ffs-3">11×14</li>
+              <li class="frame-card__size" id="ffs-4">16×20</li>
+              <li class="frame-card__size" id="ffs-5">20×24</li>
+              <li class="frame-card__size" id="ffs-6">24×30</li>
+            </ul>
+            <a href="https://wa.me/252612104127" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--full" id="btn-frame-float">ORDER FLOAT FRAME</a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Features strip -->
+      <div class="frames__features reveal-item" style="--delay: 0ms">
+        <div class="frames__feature">
+          <span class="frames__feature-icon" aria-hidden="true">⬛</span>
+          <h4 class="frames__feature-title">ARCHIVE QUALITY</h4>
+          <p class="body-md frames__feature-desc">Acid-free backing board and UV-resistant acrylic glazing protect your prints for generations.</p>
+        </div>
+        <div class="frames__feature-divider" aria-hidden="true"></div>
+        <div class="frames__feature">
+          <span class="frames__feature-icon" aria-hidden="true">✦</span>
+          <h4 class="frames__feature-title">CUSTOM SIZING</h4>
+          <p class="body-md frames__feature-desc">Need a non-standard size? We cut bespoke frames to millimetre precision for any print dimension.</p>
+        </div>
+        <div class="frames__feature-divider" aria-hidden="true"></div>
+        <div class="frames__feature">
+          <span class="frames__feature-icon" aria-hidden="true">⬜</span>
+          <h4 class="frames__feature-title">MAT COLOURS</h4>
+          <p class="body-md frames__feature-desc">Choose from Pure White, Warm Ivory, or Black mat boards to best suit your photograph and décor.</p>
+        </div>
+        <div class="frames__feature-divider" aria-hidden="true"></div>
+        <div class="frames__feature">
+          <span class="frames__feature-icon" aria-hidden="true">↗</span>
+          <h4 class="frames__feature-title">BUNDLE &amp; SAVE</h4>
+          <p class="body-md frames__feature-desc">Order any frame together with a print session or album and receive 15% off your frame order.</p>
+        </div>
+      </div>
+
+      <!-- Custom order CTA bar -->
+      <div class="frames__cta reveal-item" style="--delay: 0ms">
+        <div class="frames__cta-text">
+          <h3 class="frames__cta-headline">NEED SOMETHING CUSTOM?</h3>
+          <p class="body-md frames__cta-desc">Gallery wall sets, multi-frame arrangements, bespoke dimensions — we handle it all.</p>
+        </div>
+        <a href="https://wa.me/252612104127" target="_blank" rel="noopener noreferrer" class="btn btn--inverted" id="frames-cta-btn">GET A CUSTOM QUOTE ↗</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ABOUT US
+  ========================================================= -->
+  <section class="about section" id="about">
+    <div class="container">
+      <!-- Photographer & Mogadishu photography collage (Top) -->
+      <div class="about__collage" id="team-collage">
+        <div class="about__photo reveal-item" style="--delay: 0ms">
+          <img
+            src="images/about_custom_1.jpg"
+            alt="Historical Mogadishu minaret tower landmark"
+            class="about__photo-img"
+            loading="lazy"
+          >
+        </div>
+        <div class="about__photo about__photo--mid reveal-item" style="--delay: 120ms">
+          <img
+            src="images/about_custom_2.jpg"
+            alt="Historic arches of Mogadishu cathedral ruins"
+            class="about__photo-img"
+            loading="lazy"
+          >
+        </div>
+        <div class="about__photo about__photo--tall reveal-item" style="--delay: 240ms">
+          <img
+            src="images/about_custom_3.jpg"
+            alt="Aerial view of Mogadishu beach, coastline and city"
+            class="about__photo-img"
+            loading="lazy"
+          >
+        </div>
+        <div class="about__photo about__photo--mid reveal-item" style="--delay: 360ms">
+          <img
+            src="images/about_custom_4.jpg"
+            alt="Mogadishu oceanfront and city skyline"
+            class="about__photo-img"
+            loading="lazy"
+          >
+        </div>
+        <div class="about__photo reveal-item" style="--delay: 480ms">
+          <img
+            src="images/about_custom_5.jpg"
+            alt="Portrait of a woman at Mogadishu cathedral ruins by Xusuus Photography"
+            class="about__photo-img"
+            loading="lazy"
+          >
+        </div>
+      </div>
+
+      <!-- About Us text (Bottom) -->
+      <div class="about__intro">
+        <span class="label-caps about__eyebrow">ABOUT US</span>
+        <h2 class="about__headline">
+          A DEDICATED TEAM OF PHOTOGRAPHERS, CAPTURING PRECIOUS MOMENTS WITH EVERY CLICK
+        </h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SERVICES
+  ========================================================= -->
+  <section class="services section--alt" id="services">
+    <div class="container">
+      <span class="label-caps services__eyebrow">OUR SERVICES</span>
+
+      <div class="services__list" role="list">
+
+        <div class="services__item reveal-item" role="listitem" id="service-wedding" style="--delay: 0ms">
+          <div class="services__item-left">
+            <span class="services__num label-caps">One</span>
+            <div class="services__item-text">
+              <h3 class="services__item-name">WEDDING PHOTOGRAPHY</h3>
+              <p class="services__item-desc body-md">We capture beautiful memories that reflect your unique love story</p>
+            </div>
+          </div>
+          <span class="services__arrow" aria-hidden="true">→</span>
+        </div>
+
+        <div class="services__item reveal-item" role="listitem" id="service-event" style="--delay: 80ms">
+          <div class="services__item-left">
+            <span class="services__num label-caps">Two</span>
+            <div class="services__item-text">
+              <h3 class="services__item-name">EVENT PHOTOGRAPHY</h3>
+              <p class="services__item-desc body-md">Impeccable coverage documenting milestones, galas, and corporate celebrations</p>
+            </div>
+          </div>
+          <span class="services__arrow" aria-hidden="true">→</span>
+        </div>
+
+        <div class="services__item services__item--last reveal-item" role="listitem" id="service-portrait" style="--delay: 160ms">
+          <div class="services__item-left">
+            <span class="services__num label-caps">Three</span>
+            <div class="services__item-text">
+              <h3 class="services__item-name">PORTRAIT PHOTOGRAPHY</h3>
+              <p class="services__item-desc body-md">Refined studio and environmental portraits that depict meaningful expressions</p>
+            </div>
+          </div>
+          <span class="services__arrow" aria-hidden="true">→</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PORTFOLIO COLLECTION
+  ========================================================= -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+
+      <!-- Portfolio grid -->
+      <div class="portfolio__grid">
+
+        <article class="portfolio__card reveal-item" style="--delay: 0ms" id="portfolio-card-1">
+          <div class="portfolio__card-img-wrap">
+            <span class="portfolio__card-num label-caps" aria-hidden="true">01</span>
+            <img
+              src="images/collection_new_1.jpg"
+              alt="Basketball hoop against a bright sunny sky"
+              class="portfolio__card-img"
+              loading="lazy"
+            >
+          </div>
+          <h3 class="portfolio__card-name">STREET BALL</h3>
+          <time class="portfolio__card-date label-caps" datetime="2023-08-02">8/2/23</time>
+        </article>
+
+        <article class="portfolio__card reveal-item" style="--delay: 150ms" id="portfolio-card-2">
+          <div class="portfolio__card-img-wrap">
+            <span class="portfolio__card-num label-caps" aria-hidden="true">02</span>
+            <img
+              src="images/collection_new_2.jpg"
+              alt="Collage of local basketball player and a street game at sunset"
+              class="portfolio__card-img"
+              loading="lazy"
+            >
+          </div>
+          <h3 class="portfolio__card-name">LOCAL TALENT</h3>
+          <time class="portfolio__card-date label-caps" datetime="2023-08-15">8/15/23</time>
+        </article>
+
+        <article class="portfolio__card reveal-item" style="--delay: 300ms" id="portfolio-card-3">
+          <div class="portfolio__card-img-wrap">
+            <span class="portfolio__card-num label-caps" aria-hidden="true">03</span>
+            <img
+              src="images/collection_new_3.jpg"
+              alt="Group of happy schoolchildren waving and smiling"
+              class="portfolio__card-img"
+              loading="lazy"
+            >
+          </div>
+          <h3 class="portfolio__card-name">COMMUNITY</h3>
+          <time class="portfolio__card-date label-caps" datetime="2023-05-21">5/21/23</time>
+        </article>
+
+      </div>
+
+      <!-- "COLLECTION" wordmark banner -->
+      <div class="portfolio__footer">
+        <h2 class="portfolio__collection-word">COLLECTION</h2>
+        <div class="portfolio__nav-btns">
+          <button class="icon-btn icon-btn--dark" id="portfolio-prev" aria-label="Previous">←</button>
+          <button class="icon-btn icon-btn--dark" id="portfolio-next" aria-label="Next">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CTA BANNER
+  ========================================================= -->
+  <section class="cta" id="cta" aria-label="Call to action">
+    <div class="cta__bg">
+      <img
+        src="images/cta_background.png"
+        alt=""
+        class="cta__bg-img"
+        aria-hidden="true"
+        loading="lazy"
+      >
+      <div class="cta__overlay" aria-hidden="true"></div>
+    </div>
+    <div class="cta__content container">
+      <p class="label-caps cta__eyebrow">INSTANTLY GET THE BEST</p>
+      <div class="cta__bottom">
+        <h2 class="cta__word">PHOTOGRAPHER</h2>
+        <a href="https://wa.me/252612104127" target="_blank" rel="noopener noreferrer" class="cta__link" id="cta-link">
+          <span class="label-caps cta__link-text">FOR ALL YOUR NEEDS</span>
+          <span class="cta__link-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CONTACT
+  ========================================================= -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+
+        <div class="contact__info">
+          <span class="label-caps contact__eyebrow">GET IN TOUCH</span>
+          <h2 class="contact__headline">LET'S CREATE SOMETHING EXTRAORDINARY</h2>
+          <div class="contact__details">
+            <div class="contact__detail">
+              <span class="label-caps contact__detail-label">WHATSAPP / PHONE</span>
+              <a href="https://wa.me/252612104127" target="_blank" rel="noopener noreferrer" class="contact__detail-val" id="contact-phone">+252 61 210 4127 ↗</a>
+            </div>
+            <div class="contact__detail">
+              <span class="label-caps contact__detail-label">EMAIL</span>
+              <a href="mailto:hello@xusuus.so" class="contact__detail-val" id="contact-email">hello@xusuus.so</a>
+            </div>
+            <div class="contact__detail">
+              <span class="label-caps contact__detail-label">LOCATION</span>
+              <address class="contact__detail-val contact__address">
+                Taleex, Banadir Region<br>
+                Mogadishu, Somalia
+              </address>
+            </div>
+          </div>
+        </div>
+
+        <!-- Big Logo & Direct WhatsApp Link -->
+        <div class="contact__brand-box reveal-item" style="--delay: 150ms">
+          <div class="contact__logo-large">XUSUUS</div>
+          <p class="label-caps contact__brand-tagline">FILM &amp; PHOTOGRAPHY · MOGADISHU</p>
+          <a href="https://wa.me/252612104127" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--full contact__whatsapp-btn" id="contact-whatsapp-main">
+            CHAT DIRECTLY ON WHATSAPP ↗
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================= -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <!-- Logo + social -->
+        <div class="footer__brand">
+          <div class="footer__logo" aria-label="Xusuus">XU<br>SU<br>US</div>
+          <div class="footer__socials">
+            <a href="#" class="footer__social" aria-label="Facebook" id="social-fb">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/xusuus_film_photography?igsh=OXl3Z2g4d203eHBv" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="Instagram" id="social-ig">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@xusuus_film_photography?_r=1&_t=ZS-98GqhXlUh79" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="TikTok" id="social-tt">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 3 15.68 6.34 6.34 0 0 0 9.34 22a6.34 6.34 0 0 0 6.34-6.34V9.05a8.16 8.16 0 0 0 4.91 1.62V7.22a4.85 4.85 0 0 1-1-.53z"/></svg>
+            </a>
+            <a href="#" class="footer__social" aria-label="YouTube" id="social-yt">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon fill="#000" points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Nav links -->
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <a href="#about" class="footer__nav-link" id="footer-about">About</a>
+          <a href="#portfolio" class="footer__nav-link" id="footer-portfolio">Portfolio</a>
+          <a href="#services" class="footer__nav-link" id="footer-services">Services</a>
+          <a href="#albums" class="footer__nav-link" id="footer-albums">Albums</a>
+          <a href="#contact" class="footer__nav-link" id="footer-contact">Contact</a>
+          <a href="#" class="footer__nav-link" id="footer-privacy">Privacy Policy</a>
+        </nav>
+
+        <!-- Contact details -->
+        <div class="footer__contact">
+          <div class="footer__contact-block">
+            <p class="label-caps footer__contact-label">CONTACT US</p>
+            <p class="footer__contact-phone">+252 61 771 9090</p>
+            <a href="mailto:hello@xusuus.so" class="footer__contact-email">hello@xusuus.so</a>
+          </div>
+          <div class="footer__contact-block">
+            <p class="label-caps footer__contact-label">LOCATION</p>
+            <address class="footer__contact-addr">
+              Mogadishu, Somalia<br>
+              Wadada Maka Al Mukarama, Suite 4
+            </address>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright bar -->
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 XUSUUS FILM PHOTOGRAPHY. ALL RIGHTS RESERVED.</p>
+        <div class="footer__lang">
+          <a href="#" class="footer__lang-link footer__lang-link--active" id="lang-en" aria-current="true">EN</a>
+          <a href="#" class="footer__lang-link" id="lang-so">SO</a>
+          <a href="#" class="footer__lang-link" id="lang-ar">AR</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
